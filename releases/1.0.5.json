@@ -1,0 +1,38 @@
+{
+  "version": "1.0.5",
+  "apiVersion": "1",
+  "minimumWindows": "11",
+  "minimumMacOS": "14",
+  "sourceSha": "d40df0079adae4726472cd41114291b3b3dbe67f",
+  "environment": "production",
+  "unsigned": true,
+  "notarized": false,
+  "artifacts": [
+    {
+      "apiVersion": "1",
+      "arch": "amd64",
+      "bytes": 4531079,
+      "environment": "production",
+      "filename": "recipe-genie-1.0.5-windows-amd64.zip",
+      "notarized": false,
+      "platform": "windows",
+      "sha256": "7d7955c77d6a0484e0fd79a08d9a281a14d23c94213d03aaa6c0fc7cc08ae510",
+      "sourceSha": "d40df0079adae4726472cd41114291b3b3dbe67f",
+      "unsigned": true,
+      "version": "1.0.5"
+    },
+    {
+      "apiVersion": "1",
+      "arch": "arm64",
+      "bytes": 4104004,
+      "environment": "production",
+      "filename": "recipe-genie-1.0.5-darwin-arm64.zip",
+      "notarized": false,
+      "platform": "darwin",
+      "sha256": "90557901feccd3b8f6c807119a73d307923144a033e4155529f0b8977a82bb6f",
+      "sourceSha": "d40df0079adae4726472cd41114291b3b3dbe67f",
+      "unsigned": true,
+      "version": "1.0.5"
+    }
+  ]
+}
